@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f7fb;
+  font-family: "Poppins", sans-serif;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.btn-primary {
+  background: #0d6efd;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #0056d2;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #082a63;
+  color: white;
+}
+
+.dashboard-card {
+  border-radius: 15px;
+  background: white;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.hero-subtitle {
+  color: #198754;
+}
+
+.stats-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.hero-section {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  background: #f7f9fc;
+}
+
+.hero-img {
+  width: 80%;
+  max-width: 500px;
+}
+
+.stats-box {
+  background: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,.08);
+}
+
+.feature-card {
+  background: #fff;
+  text-align: center;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,.08);
+}
+
+.auth-page {
+  min-height: 100vh;
+  background: #f4f7fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  width: 450px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,.1);
+}
+
+/*   part 3*/
+.side-link {
+  text-decoration: none;
+  color: white;
+  display: block;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.side-link:hover {
+  background: rgba(255,255,255,.15);
+}
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: #0d1b52;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0px 5px 20px rgba(0,0,0,.08);
+}
+
+.card {
+  border-radius: 15px;
+}
